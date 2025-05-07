@@ -1,4 +1,3 @@
-# ui/main_window.py
 from PySide6.QtWidgets import QWidget, QVBoxLayout, QPushButton, QFileDialog, QMessageBox
 from ui.dashboard import Dashboard
 from ui.flashcard_set_selector import FlashcardSetSelector
@@ -19,8 +18,8 @@ class MainWindow(QWidget):
         self.layout = QVBoxLayout()
 
         self.dashboard_btn = QPushButton("View Dashboard")
-        self.flashcard_btn = QPushButton("Select Flashcard Set")
-        self.upload_btn = QPushButton("Upload PDF & Generate Flashcards")
+        self.flashcard_btn = QPushButton("View Your Flashcards")
+        self.upload_btn = QPushButton("Upload PDF to Generate Flashcards")
 
         self.dashboard_btn.clicked.connect(self.open_dashboard)
         self.flashcard_btn.clicked.connect(self.open_flashcard_selector)

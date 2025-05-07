@@ -1,4 +1,3 @@
-# ui/quiz_page.py
 from PySide6.QtWidgets import QWidget, QVBoxLayout, QLabel, QPushButton, QMessageBox, QButtonGroup, QRadioButton
 from database import create_connection
 

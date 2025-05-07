@@ -1,4 +1,3 @@
-# flashcard.py
 import json
 
 def parse_flashcards(json_text):

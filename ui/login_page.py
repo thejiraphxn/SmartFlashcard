@@ -1,4 +1,3 @@
-# ui/login_page.py
 from PySide6.QtWidgets import QWidget, QLabel, QLineEdit, QPushButton, QVBoxLayout, QMessageBox
 from auth import login_user
 from ui.main_window import MainWindow
@@ -43,7 +42,6 @@ class LoginWindow(QWidget):
             return
         success, message, user_id = login_user(username, password)
         
-        # self._show_message(success, message)
         if success:
             self.hide()
             self.main_window = MainWindow(user_id=user_id)

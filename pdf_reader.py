@@ -1,5 +1,4 @@
-# pdf_reader.py
-import fitz  # PyMuPDF
+import fitz
 
 def extract_text_from_pdf(file_path: str, max_pages: int = 10) -> str:
     doc = fitz.open(file_path)

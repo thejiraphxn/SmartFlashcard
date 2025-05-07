@@ -1,4 +1,3 @@
-# ui/register_page.py
 from PySide6.QtWidgets import QWidget, QLabel, QLineEdit, QPushButton, QVBoxLayout, QMessageBox
 from auth import register_user, validate_credentials
 

@@ -1,4 +1,3 @@
-# flashcard_saver.py
 import uuid
 from database import create_connection
 from ai_title_generator import generate_title
@@ -28,8 +27,11 @@ def save_flashcards_to_db(flashcards, user_id, pdf_path):
             c = card["options"]["C"]
             d = card["options"]["D"]
             correct = card["answer"]
+            SQL = f"""INSERT INTO flashcards 
+            (question, option_a, option_b, option_c, option_d, correct_option, created_by, set_id) 
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s)"""
             cursor.execute(
-                "INSERT INTO flashcards (question, option_a, option_b, option_c, option_d, correct_option, created_by, set_id) VALUES (%s, %s, %s, %s, %s, %s, %s, %s)",
+                SQL,
                 (q, a, b, c, d, correct, user_id, set_id)
             )
             flashcard_ids.append(cursor.lastrowid)

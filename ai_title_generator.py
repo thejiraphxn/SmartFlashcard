@@ -1,4 +1,3 @@
-# ai_title_generator.py
 import requests
 
 OLLAMA_BASE_URL = "http://localhost:11434/api/generate"

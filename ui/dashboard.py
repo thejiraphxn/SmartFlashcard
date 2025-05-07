@@ -1,4 +1,3 @@
-# ui/dashboard.py
 from PySide6.QtWidgets import QWidget, QLabel, QVBoxLayout, QPushButton, QMessageBox
 from database import create_connection
 
